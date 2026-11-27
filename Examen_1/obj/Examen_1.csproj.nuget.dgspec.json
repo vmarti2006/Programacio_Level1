@@ -1,26 +1,27 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\victo\\Documents\\DAW1_2\\Programacio\\Programacio_Level1\\Examen_1\\Examen_1.csproj": {}
+    "/home/vimasa/Documentos/Programacio/Programacio_Level1/Examen_1/Examen_1.csproj": {}
   },
   "projects": {
-    "C:\\Users\\victo\\Documents\\DAW1_2\\Programacio\\Programacio_Level1\\Examen_1\\Examen_1.csproj": {
+    "/home/vimasa/Documentos/Programacio/Programacio_Level1/Examen_1/Examen_1.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\victo\\Documents\\DAW1_2\\Programacio\\Programacio_Level1\\Examen_1\\Examen_1.csproj",
+        "projectUniqueName": "/home/vimasa/Documentos/Programacio/Programacio_Level1/Examen_1/Examen_1.csproj",
         "projectName": "Examen_1",
-        "projectPath": "C:\\Users\\victo\\Documents\\DAW1_2\\Programacio\\Programacio_Level1\\Examen_1\\Examen_1.csproj",
-        "packagesPath": "C:\\Users\\victo\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\victo\\Documents\\DAW1_2\\Programacio\\Programacio_Level1\\Examen_1\\obj\\",
+        "projectPath": "/home/vimasa/Documentos/Programacio/Programacio_Level1/Examen_1/Examen_1.csproj",
+        "packagesPath": "/home/vimasa/.nuget/packages/",
+        "outputPath": "/home/vimasa/Documentos/Programacio/Programacio_Level1/Examen_1/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\victo\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "/home/vimasa/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
         ],
         "sources": {
-          "https://api.nuget.org/v3/index.json": {}
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nuget.pkg.github.com/utrescu/index.json": {}
         },
         "frameworks": {
           "net10.0": {
@@ -54,12 +55,18 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[10.0.14, 10.0.14]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/10.0.114/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",

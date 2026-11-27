@@ -1,8 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "7gtJe+3bK1k=",
+  "dgSpecHash": "wV1H6F9WybY=",
   "success": true,
-  "projectFilePath": "C:\\Users\\victo\\Documents\\DAW1_2\\Programacio\\Programacio_Level1\\23_Pistolero\\23_Pistolero.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "/home/vimasa/Documentos/Programacio/Programacio_Level1/23_Pistolero/23_Pistolero.csproj",
+  "expectedPackageFiles": [
+    "/home/vimasa/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.14/microsoft.aspnetcore.app.ref.10.0.14.nupkg.sha512"
+  ],
   "logs": []
 }

@@ -4,7 +4,8 @@ class Program
 {
     static void Main(string[] args)
     {
-        var lletra = File.ReadAllText("TextACodificar.txt");
+        var lletra_sinforma = File.ReadAllText("TextACodificar.txt");
+        var lletra = lletra_sinforma.ToLower();
 
         List<char> abc = ['a', 'b', 'c', 'ç', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'ñ', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z'];
 
@@ -20,5 +21,6 @@ class Program
                 }
             }
         }
+        Console.WriteLine(codificat);
     }
 }
