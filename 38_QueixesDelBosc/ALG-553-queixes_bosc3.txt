@@ -1,0 +1,28 @@
+[08:05]  Blancaneu -> Alcalde: Els set nans tornen a cantar a les tres de la matinada. No hi ha qui dormi!
+
+[08:17]  LLOP FEROTGE -> Alcalde:  SOCORS!!! Els tres porquets m'han tancat dins d'una caseta de maons i no puc sortir.
+[08:32] Hansel -> Gretel: He trobat un rastre de molles de pa que acaba al riu. Algú ha vist el camí de tornada?
+[08:46]  Fada del Roure   -> Alcalde :  Voldria demanar que es regués el jardí de les papallones. Les flors estan pansides.
+[09:03] Caputxeta -> Àvia: El camí curt és un parany per a venedors de cistelles.
+[09:19]   TRES PORQUETS -> Alcalde:  URGÈNCIA! El llop ronda una altra vegada per davant de casa nostra.
+[09:41] Bruixa del Nord -> Alcalde: Necessito que algú em retorni el calderó. El vaig deixar al costat del pantà.
+[10:02] Àvia -> Caputxeta: He rebut una visita inesperada. Porta una cistella i fa preguntes massa personals.
+[10:15]  Llop Ferotge -> Tres Porquets: M'han denunciat per fer massa soroll bufant.
+[10:28]  Príncep Enric -> Alcalde: La sabata de vidre que vaig trobar no és de la meva talla. Demano que es revisi el sistema de proves.
+[10:44]  GRETEL -> Alcalde:  Socors! En Hansel s'ha menjat el mapa de sortida i ara diu que és un berenar.
+[11:06]  Gat amb Botes -> Alcalde: El moliner ha tornat a amagar les meves botes. Això és una injustícia.
+[11:23]  Caputxeta Vermella -> Alcalde:  He vist el llop disfressat d'àvia a prop del pont. No sembla una disfressa gaire convincent.
+[11:51]  Drac de la Muntanya -> Alcalde: Demano una llicència per rostir castanyes sense que els bombers em visitin cada cinc minuts.
+[12:10]  Setè Nan -> Alcalde:  URGENCIA: el sisè nan ha agafat el meu pic i diu que ara és el propietari de la mina.
+[12:36]  Sireneta -> Alcalde: Les barques fan massa onades a la zona de les petxines. Voldria una senyalització millor.
+[13:04]  Robin dels Boscos -> Alcalde: He trobat tres carros abandonats al camí. Algú n'ha de reclamar la propietat.
+[13:27]  LLOP PETIT -> Alcalde: No puc jugar tranquil perquè tothom em confon amb el llop ferotge. Ja n'hi ha prou!
+[13:49]  Ventafocs -> Alcalde: El rellotge del campanar s'avança cinc minuts. Així no hi ha manera d'arribar puntual al ball.
+[14:12]  Follet del Pont -> Alcalde:  SOCORS! Un troll ha aparcat el seu carro davant del pont i ningú no pot passar.
+[14:38]  Alícia -> Alcalde: El conill blanc ha tornat a arribar tard a la seva pròpia reunió. Voldria que se li recordés l'horari.
+[15:01]  Fada de les Fonts -> Alcalde: L'aigua del rierol té gust de sopa. Potser algú hi ha rentat el calderó.
+[15:26]  Porquet Mitjà -> Alcalde:  El llop ha bufat la tanca del nostre hort. Necessitem reparar-la abans que s'hi fiquin els senglars.
+[15:53]  Gegant de les Botes -> Alcalde: Voldria que es pintés un pas de vianants a l'entrada de la cova.
+[16:20]  Patufet -> Alcalde: M'he tornat a perdre entre els bolets. Algú podria posar cartells a la zona baixa del bosc?
+[16:47]  Bruixa del Nord -> Alcalde:  URGÈNCIA!!! El meu drac s'ha empassat la clau de la torre i no vol tornar-la.
+[17:05]  Príncep Granota -> Alcalde: Demano que es reguli el volum dels concerts nocturns a l'estany.
